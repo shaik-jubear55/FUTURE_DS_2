@@ -1,0 +1,83 @@
+# ──────────────────────────────────────────
+#  .gitignore — Business Sales Analytics 2026
+# ──────────────────────────────────────────
+
+# ── Python ───────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual Environments ─────────────────
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# ── Jupyter Notebooks checkpoints ────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Generated Charts (reproducible) ──────
+notebooks/charts/*.png
+notebooks/charts/*.jpg
+notebooks/charts/*.svg
+
+# ── Data Files (large / sensitive) ───────
+# Uncomment the line below if you do NOT want to commit the CSV
+# data/sales_data_2026.csv
+
+# ── Power BI Files ────────────────────────
+*.pbix
+*.pbit
+
+# ── Excel / Office Files ─────────────────
+*.xlsx
+*.xls
+*.xlsm
+
+# ── OS & Editor Junk ─────────────────────
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+
+# ── Logs & Temp Files ─────────────────────
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# ── Coverage & Testing ────────────────────
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# ── Secrets & Credentials ─────────────────
+.env
+*.env
+secrets.py
+config_local.py
